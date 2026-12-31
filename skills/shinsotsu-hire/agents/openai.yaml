@@ -1,0 +1,4 @@
+interface:
+  display_name: "新卒採用アシスタント"
+  short_description: "新卒採用の応募台帳と返信、面接日程を照合して今日の対応を整理"
+  default_prompt: "$shinsotsu-hire 今日の新卒採用の対応を整理し、必要な連絡の文案を作ってください。"
