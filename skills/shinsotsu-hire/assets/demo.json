@@ -1,0 +1,233 @@
+{
+  "company": "株式会社ハコ（架空）",
+  "owner": "森",
+  "base": "2027-06-11T15:00:00+09:00",
+  "now": "2027-06-14T09:00:00+09:00",
+  "rows": [
+    {
+      "app": "A-104",
+      "person": "U07",
+      "name": "小林 陽菜",
+      "email": "u07@example.invalid",
+      "year": 2028,
+      "role": "営業職",
+      "source": "あおば紹介",
+      "stage": "最終面接",
+      "task": "連絡",
+      "due": "2027-06-14T09:00:00+09:00",
+      "detail": "応募フォームは「コバヤシ ヒナ」、エントリーシートは「コバヤシ ハルナ」。本人にフリガナを確認。成績証明書は任意、来社時は卒業見込証明書の原本を持参。"
+    },
+    {
+      "app": "A-105",
+      "person": "U07",
+      "name": "小林 陽菜",
+      "email": "u07@example.invalid",
+      "year": 2028,
+      "role": "開発職",
+      "source": "自社採用サイト",
+      "stage": "書類選考",
+      "task": "社内確認",
+      "due": "2027-06-17T09:00",
+      "detail": "書類選考を予定"
+    },
+    {
+      "app": "A-106",
+      "person": "U08",
+      "name": "中村 蓮",
+      "email": "u08@example.invalid",
+      "year": 2028,
+      "role": "営業職",
+      "source": "会社説明会",
+      "stage": "一次面接",
+      "task": "面接調整",
+      "due": "2027-06-14T09:00:00+09:00",
+      "detail": "未返信なら候補日時を再確認"
+    },
+    {
+      "app": "A-107",
+      "person": "U09",
+      "name": "佐藤 葵",
+      "email": "u09@example.invalid",
+      "year": 2028,
+      "role": "営業職",
+      "source": "あおば紹介",
+      "stage": "書類選考",
+      "task": "提出依頼",
+      "due": "2027-06-14T09:00:00+09:00",
+      "detail": "エントリーシートの提出を依頼"
+    },
+    {
+      "app": "A-108",
+      "person": "U10",
+      "name": "佐藤 葵",
+      "email": "u10@example.invalid",
+      "year": 2028,
+      "role": "開発職",
+      "source": "みどり紹介",
+      "stage": "一次面接",
+      "task": "社内確認",
+      "due": "2027-06-14T09:00:00+09:00",
+      "detail": "面接評価の提出状況を確認"
+    },
+    {
+      "app": "A-109",
+      "person": "U11",
+      "name": "鈴木 大和",
+      "email": "u11@example.invalid",
+      "year": 2028,
+      "role": "営業職",
+      "source": "自社採用サイト",
+      "stage": "内々定",
+      "task": "回答待ち",
+      "due": "2027-06-15T18:00",
+      "detail": "内々定への回答を確認"
+    },
+    {
+      "app": "A-110",
+      "person": "U12",
+      "name": "伊藤 凛",
+      "email": "u12@example.invalid",
+      "year": 2028,
+      "role": "営業職",
+      "source": "みどり紹介",
+      "stage": "書類選考",
+      "task": "提出依頼",
+      "due": "2027-06-14T09:00:00+09:00",
+      "detail": "履歴書の修正版を依頼"
+    }
+  ],
+  "events": [
+    {
+      "app": "A-108",
+      "event": "demo-1",
+      "at": "2027-06-11T16:00",
+      "kind": "reviewers",
+      "data": {
+        "reviewers": [
+          "田中",
+          "山本"
+        ],
+        "due": "2027-06-11T18:00"
+      }
+    },
+    {
+      "app": "A-108",
+      "event": "demo-2",
+      "at": "2027-06-11T17:40",
+      "kind": "evaluation",
+      "data": {
+        "reviewer": "田中"
+      }
+    },
+    {
+      "app": "A-110",
+      "event": "demo-3",
+      "at": "2027-06-11T17:42",
+      "kind": "document",
+      "data": {
+        "document": "履歴書",
+        "version": 1
+      }
+    },
+    {
+      "app": "A-110",
+      "event": "demo-4",
+      "at": "2027-06-11T17:45",
+      "kind": "approve",
+      "data": {
+        "document": "履歴書",
+        "version": 1
+      }
+    },
+    {
+      "app": "A-110",
+      "event": "demo-5",
+      "at": "2027-06-11T17:48",
+      "kind": "task",
+      "data": {
+        "task": "提出依頼",
+        "due": "2027-06-14T09:00:00+09:00",
+        "detail": "履歴書の修正版を依頼"
+      }
+    },
+    {
+      "app": "A-107",
+      "event": "demo-6",
+      "at": "2027-06-14T08:20",
+      "kind": "withdraw",
+      "data": {
+        "reason": "営業職の選考辞退。紹介会社へ共有済み"
+      }
+    },
+    {
+      "app": "A-106",
+      "event": "demo-7",
+      "at": "2027-06-14T08:42",
+      "kind": "reply",
+      "data": {
+        "detail": "本人から面接希望日時の返信あり",
+        "choices": [
+          "2027-06-16T14:00:00+09:00",
+          "2027-06-16T16:00:00+09:00"
+        ]
+      }
+    },
+    {
+      "app": "A-110",
+      "event": "demo-8",
+      "at": "2027-06-14T08:55",
+      "kind": "document",
+      "data": {
+        "document": "履歴書",
+        "version": 2
+      }
+    },
+    {
+      "app": "A-104",
+      "event": "demo-9",
+      "at": "2027-06-14T09:50",
+      "kind": "document",
+      "data": {
+        "document": "エントリーシート",
+        "version": 2,
+        "note": "本人が「コバヤシ ヒナ」と回答。修正版を確認"
+      }
+    }
+  ],
+  "meet": {
+    "app": "A-106",
+    "panel": [
+      "tanaka@example.invalid",
+      "yamamoto@example.invalid"
+    ],
+    "minutes": 45,
+    "choices": [
+      "2027-06-16T14:00:00+09:00",
+      "2027-06-16T16:00:00+09:00"
+    ],
+    "availability": {
+      "time_min": "2027-06-16T14:00:00+09:00",
+      "time_max": "2027-06-16T17:00:00+09:00",
+      "calendars": [
+        {
+          "calendar_id": "tanaka@example.invalid",
+          "busy": [
+            {
+              "start": "2027-06-16T14:15:00+09:00",
+              "end": "2027-06-16T14:45:00+09:00"
+            }
+          ]
+        },
+        {
+          "calendar_id": "yamamoto@example.invalid",
+          "busy": [
+            {
+              "start": "2027-06-16T15:00:00+09:00",
+              "end": "2027-06-16T15:45:00+09:00"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
